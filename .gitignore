@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+shots/
+*.mp4
+.DS_Store
+game.html
